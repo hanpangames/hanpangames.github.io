@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hanpan</title>
+<meta name="description" content="Hanpan makes simple games you can play in your browser, one round at a time.">
+<meta name="theme-color" content="#2a2c30">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<link rel="icon" href="img/logo-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="img/logo-180.png">
+<!-- link previews on social sites and chat apps: these need full URLs -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hanpan">
+<meta property="og:title" content="Hanpan">
+<meta property="og:description" content="Simple games, one round at a time. Play free in your browser.">
+<meta property="og:url" content="https://hanpangames.github.io/">
+<meta property="og:image" content="https://hanpangames.github.io/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Hanpan logo: simple games, one round at a time">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root { --bg: #232529; --card: #2e3137; --text: #ece6d8; --dim: rgba(236,230,216,.62);
+          --accent: #c79a63; --accent-hi: #d6aa73; --line: rgba(255,255,255,.08); }
+  * { box-sizing: border-box; }
+  html { background: var(--bg); }
+  body { margin: 0; color: var(--text); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+         -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+
+  /* header: logo, name, one-liner, links */
+  header { padding: 56px 0 40px; }
+  .brand { display: flex; align-items: center; gap: 16px; }
+  .brand img { width: 64px; height: 64px; border-radius: 15px; }
+  h1 { margin: 0; font-size: 36px; line-height: 1.1; letter-spacing: .3px; }
+  .tagline { margin: 4px 0 0; color: var(--dim); font-size: 18px; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+  .links a { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 999px;
+             background: var(--card); text-decoration: none; font-size: 15px; font-weight: 600;
+             border: 1px solid var(--line); }
+  .links a:hover { background: #383c43; }
+  .links svg { width: 18px; height: 18px; fill: currentColor; }
+
+  /* games */
+  h2 { margin: 0 0 16px; font-size: 14px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--dim); }
+  .games { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+  .game { display: flex; flex-direction: column; background: var(--card); border-radius: 16px; overflow: hidden;
+          border: 1px solid var(--line); text-decoration: none; transition: transform .15s, box-shadow .15s; }
+  .game:hover { transform: translateY(-3px); box-shadow: 0 14px 34px rgba(0,0,0,.35); }
+  .game img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: #3f4247; }
+  .game .body { display: flex; flex-direction: column; gap: 6px; padding: 16px 18px 18px; flex: 1; }
+  .game h3 { margin: 0; font-size: 20px; }
+  .game p { margin: 0; color: var(--dim); font-size: 15px; flex: 1; }
+  .game .row { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 10px; }
+  .tags { display: flex; gap: 6px; }
+  .tags span { padding: 2px 9px; border-radius: 6px; background: rgba(255,255,255,.07); font-size: 13px; color: var(--dim); }
+  .play { padding: 7px 18px; border-radius: 10px; background: var(--accent); color: #1f1a14; font-weight: 700; font-size: 15px; }
+  .game:hover .play { background: var(--accent-hi); }
+  .more { margin: 18px 0 0; color: var(--dim); font-size: 15px; }
+
+  footer { margin-top: 64px; padding: 28px 0 40px; border-top: 1px solid var(--line); color: var(--dim); font-size: 14px;
+           display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; }
+  footer a { color: var(--text); }
+
+  @media (max-width: 520px) {
+    header { padding: 36px 0 28px; }
+    .brand img { width: 52px; height: 52px; border-radius: 12px; }
+    h1 { font-size: 30px; }
+    .tagline { font-size: 16px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <img src="img/logo.svg" alt="" width="64" height="64">
+      <div>
+        <h1>Hanpan</h1>
+        <p class="tagline">Simple games, one round at a time.</p>
+      </div>
+    </div>
+    <nav class="links" aria-label="Hanpan elsewhere">
+      <a href="https://www.youtube.com/@hanpangames"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1-5.8 3.1z"/></svg>YouTube</a>
+      <a href="https://x.com/hanpangames"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.2 2.3h3.4l-7.4 8.4 8.7 11.5h-6.8l-5.3-7-6.1 7H1.3l7.9-9L.9 2.3h7l4.8 6.4 5.5-6.4zm-1.2 17.9h1.9L7.1 4.2H5.1l11.9 16z"/></svg>X</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Games</h2>
+    <div class="games">
+      <!-- one card per game; copy this block for the next one -->
+      <a class="game" href="/ricesort/">
+        <img src="img/ricesort.jpg" alt="Black and white rice grains being sorted with chopsticks" width="640" height="360" loading="lazy">
+        <div class="body">
+          <h3>Rice Sort</h3>
+          <p>Push the black rice left and the white rice right with chopsticks. No timer, no score, just sorting.</p>
+          <div class="row">
+            <div class="tags"><span>Mouse</span><span>Touch</span></div>
+            <span class="play">Play</span>
+          </div>
+        </div>
+      </a>
+    </div>
+    <p class="more">More games on the way.</p>
+  </main>
+
+  <footer>
+    <span>Contact: <a href="mailto:hanpangames@gmail.com">hanpangames@gmail.com</a></span>
+    <span>© 2026 Hanpan</span>
+  </footer>
+</div>
+</body>
+</html>

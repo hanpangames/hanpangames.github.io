@@ -7,3 +7,4 @@
 - 한 줄 소개: "Simple games, one round at a time." 계정·홍보 결정은 `F:\claude\notes\PROMOTION.md`.
 - 로컬 실행: `powershell -ExecutionPolicy Bypass -File serve.ps1` → http://localhost:8768/ (`/ricesort/` 같은 게임 링크는 로컬에서는 열리지 않음)
 - 배포: main에 push하면 https://hanpangames.github.io/ 가 1분쯤 뒤 갱신. 원격은 hanpangames 계정, 커밋 작성자는 Hanpan(이 저장소 git config에 설정됨).
+- 방문 통계: Cloudflare Web Analytics, 사이트 hanpangames.github.io 하나로 허브와 모든 게임을 집계(경로로 구분). 각 페이지 `</body>` 앞에 같은 스크립트 한 줄.
